@@ -1,31 +1,29 @@
-<!-- ================= HEADER ================= -->
+
+<!-- =============== ANIMATED HEADER =============== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:141E30,100:243B55&height=150&section=header&text=Tanu%20Sharma&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=55" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:303030,100:666666&height=180&section=header&text=Tanu%20Sharma&fontSize=52&fontColor=ffffff&fontAlignY=38&animation=fadeIn" />
 
-### Computer Science Engineering Student | Aspiring Software Developer
+<img src="https://readme-typing-svg.demolab.com?font=Segoe+UI&weight=600&size=19&duration=3000&pause=1000&color=BDBDBD&center=true&vCenter=true&width=750&lines=Computer+Science+Engineering+Student;Aspiring+Software+Developer;Full+Stack+Development+Enthusiast;Problem+Solver+%7C+Tech+Explorer" alt="Typing SVG" />
 
-Building projects • Solving problems • Learning continuously
+<br/>
 
 <p>
-  <a href="https://tanusharma-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/tanu-sharma-2b362b3a1/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:tanusharma1928@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://github.com/tanusharma1928-stack">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+<a href="https://tanusharma-portfolio.vercel.app/">
+<img src="https://img.shields.io/static/v1?label=&message=PORTFOLIO&color=292929&style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/tanu-sharma-2b362b3a1/">
+<img src="https://img.shields.io/static/v1?label=&message=LINKEDIN&color=404040&style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/tanusharma1928-stack">
+<img src="https://img.shields.io/static/v1?label=&message=GITHUB&color=555555&style=for-the-badge&logo=github&logoColor=white" />
+</a>
 </p>
 
 </div>
 
----
+<!-- =============== HEADER END =============== -->
 
 ## 👩‍💻 About Me
 
@@ -106,25 +104,18 @@ B.Tech – Computer Science Engineering
 
 ---
 
-## 🤝 Let's Connect
+
+<!-- =============== ANIMATED FOOTER =============== -->
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/tanu-sharma-2b362b3a1/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-<a href="mailto:tanusharma1928@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-</a>
-<a href="https://tanusharma-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
-</a>
-<a href="https://github.com/tanusharma1928-stack">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
+<br/>
 
-### ✨ "Turning ideas into code, and code into solutions."
+### ✨ Turning ideas into code, and code into solutions.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:243B55,100:141E30&height=80&section=footer" width="100%" alt="Footer banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:666666,50:303030,100:000000&height=120&section=footer&animation=fadeIn" />
 
 </div>
+
+<!-- =============== FOOTER END =============== -->
+
