@@ -122,16 +122,13 @@ B.Tech – Computer Science Engineering
 </a>
 
 <a href="https://github.com/tanusharma1928-stack">
-<img src="https://img.shields.io/badge/GITHUB-181818?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/static/v1?label=&message=GITHUB&color=555555&style=for-the-badge&logo=github&logoColor=white" />
 </a>
 </p>
 
 ### ✨ "Turning ideas into code, and code into solutions."
 
 </div>
-
-<!-- =============== END =============== -->
-
 
 <!-- =============== FOOTER END =============== -->
 
