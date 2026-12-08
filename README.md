@@ -90,32 +90,52 @@ B.Tech – Computer Science Engineering
 
 ---
 
+<!-- =============== GITHUB STATISTICS =============== -->
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=tanusharma1928-stack&show_icons=true&theme=tokyonight&hide_border=true" width="49%" alt="Tanu's GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=tanusharma1928-stack&show_icons=true&theme=github_dark&hide_border=true&cache_seconds=86400" width="49%" alt="GitHub Statistics" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanusharma1928-stack&layout=compact&theme=tokyonight&hide_border=true" width="41%" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanusharma1928-stack&layout=compact&theme=github_dark&hide_border=true&cache_seconds=86400" width="41%" alt="Top Languages" />
 
-<img src="https://streak-stats.demolab.com?user=tanusharma1928-stack&theme=tokyonight&hide_border=true" width="65%" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=tanusharma1928-stack&theme=github-dark-blue&hide_border=true" width="65%" alt="GitHub Streak" />
 
 </div>
 
 ---
 
+<!-- =============== LET'S CONNECT =============== -->
 
-<!-- =============== ANIMATED FOOTER =============== -->
+## 🤝 Let's Connect
 
 <div align="center">
 
-<br/>
+<p>
+<a href="https://www.linkedin.com/in/tanu-sharma-2b362b3a1/">
+<img src="https://img.shields.io/badge/LINKEDIN-404040?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-### ✨ Turning ideas into code, and code into solutions.
+<a href="https://tanusharma-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-505050?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:666666,50:303030,100:000000&height=120&section=footer&animation=fadeIn" />
+<a href="mailto:tanusharma1928@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-303030?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://github.com/tanusharma1928-stack">
+<img src="https://img.shields.io/badge/GITHUB-181818?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
+
+### ✨ "Turning ideas into code, and code into solutions."
 
 </div>
+
+<!-- =============== END =============== -->
+
 
 <!-- =============== FOOTER END =============== -->
 
